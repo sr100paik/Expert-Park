@@ -21,7 +21,7 @@ const Footer: React.FC = () => {
               <a href="#" className="p-2 bg-white/10 rounded-full hover:bg-[#C5A059] transition-colors">
                 <Linkedin size={20} />
               </a>
-              <a href="mailto:contact@parkhumseok.com" className="p-2 bg-white/10 rounded-full hover:bg-[#C5A059] transition-colors">
+              <a href="mailto:phumseok.park@gmail.com" className="p-2 bg-white/10 rounded-full hover:bg-[#C5A059] transition-colors">
                 <Mail size={20} />
               </a>
             </div>
@@ -50,7 +50,7 @@ const Footer: React.FC = () => {
               </li>
               <li className="flex items-center space-x-3">
                 <Mail size={20} className="text-[#C5A059]" />
-                <span>info@parkhumseok.com</span>
+                <span>phumseok.park@gmail.com</span>
               </li>
             </ul>
           </div>
