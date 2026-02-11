@@ -52,7 +52,7 @@ const Home: React.FC = () => {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
             <div>
               <span className="text-[#C5A059] font-bold tracking-widest uppercase mb-4 block">The Challenge</span>
-              <h2 className="text-3xl md:text-4xl font-bold font-serif-kr text-[#1A365D] mb-6 leading-snug">
+              <h2 className="text-2xl md:text-3xl font-bold font-serif-kr text-[#1A365D] mb-6 leading-snug">
                 "사업 확장, 투자 유치, 혹은 구조 조정...<br />
                 기업이 마주하는 수많은 변곡점에서<br />
                 누구를 믿으시겠습니까?"
